@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CTP_println - tp255</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>void println(char[] codes, int[] r, int[]g, int[] b)</h1>
+        <p class="session-info">tp255 / CTP_println.java</p>
+    </header>
+    <main>
+
+<p>::: question
+<strong>La valeur d'une variable de type int[] une fois initialisée, comme vous le savez bien c'est ...</strong></p>
+<ul>
+<li>[ ] un entier
+<blockquote>
+<p>Hum, le tableau contient des entiers, mais la variable de type tableau est l'adresse mémoire du premier élément.</p>
+</blockquote>
+</li>
+<li>[x] une adresse
+<blockquote>
+<p>Exactement ! Et du coup, println(t) n'affiche pas ce que l'on souhaiterait ...</p>
+</blockquote>
+</li>
+<li>[ ] une liste d'entier
+<blockquote>
+<p>Ah non, la variable stocke juste l'information permettant d'accéder aux éléments en sachant juste où se trouve le premier (car les valeurs sont rangées consécutivement, c'est-à-dire les unes à la suite des autres)
+:::</p>
+</blockquote>
+</li>
+</ul>
+<p>On comprend donc mieux maintenant pourquoi il est important et intéressant d'écrire cette fonction d'affichage ;)</p>
+<table>
+<tr><th>Type de retour </th><th>Nom de la fonction</th><th>Paramètres</th></tr>
+<tr><td><code>void</code></td>
+    <td><code>println</code></td>
+    <td><code>(char[] codes, int[] r, int[] g, int[] b)</code></td>
+</tr>
+<tr><td colspan="3">Affiche la palette passée en paramètre sous la forme d'une liste <code>lettre (r,g,b)</code> à raison d'un code couleur par ligne. On supposera la palette valide et il n'est pas nécessaire de le vérifier ici. Exemples (en supposant <code>codes</code>, <code>red</code>, <code>green</code> et <code>blue</code> déjà intialisés) :
+<ul>
+<li><code>println(codes, red, green, blue)</code> affichera :<br/>
+<code>N (0,0,0)<br/>
+B (255,255,255)<br/>
+r (255,0,0)<br/>
+v (0,255,0)<br/>
+b (0,0,255)</br>
+</code>
+</li>
+</ul>
+</td></tr>
+</table>
+
+    </main>
+</body>
+</html>
