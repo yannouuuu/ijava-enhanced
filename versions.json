@@ -404,5 +404,12 @@
     "sha256": "f18836826e0c31d0fdb355dd83a3d7ea1d7d25f5ca8678675e1dbf1cf8519a2f",
     "path": "datasets/ijava/ijava-20261207-233737/ijava.jar",
     "reason": "Différences détectées dans le code décompilé"
+  },
+  {
+    "version": "ijava-20261215-072203",
+    "date": "2026-12-15T07:22:03Z",
+    "sha256": "020b9b8ba31daec593dbbe7cbdf0524d8ac90eaab9996b25ad230abdcbff5782",
+    "path": "datasets/ijava/ijava-20261215-072203/ijava.jar",
+    "reason": "Différences détectées dans le code décompilé"
   }
 ]
